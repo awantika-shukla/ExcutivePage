@@ -1,0 +1,19 @@
+@import "tailwindcss";
+ 
+body{
+    padding: 0;
+    margin: 0;
+    overflow-x: 0;
+    overflow-y: 0;
+}
+.cards{
+    gap: 20px;
+
+}
+.cardBox:hover{
+    box-shadow: 10px 20px 25px rgba(0,0,0,0.2);
+    
+ 
+    
+
+}
