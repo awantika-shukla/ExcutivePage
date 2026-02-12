@@ -7,7 +7,7 @@ const TeamSection = () => {
       <div className="max-w-4xl w-full grid grid-cols-1 md:grid-cols-3 gap-10 px-12 ">
 
        
-        <div className="group relative rounded-xl p-6 bg-black 
+        <div className="group relative rounded-xl p-6 bg-[#0d0d0d] 
                 transition-all duration-300
                 hover:bg-[#1a1a1a] ">
 
@@ -33,7 +33,7 @@ const TeamSection = () => {
         </div>
 
         
-        <div className="group relative rounded-xl p-6 bg-black 
+        <div className="group relative rounded-xl p-6 bg-[#0d0d0d]
           transition-all duration-300
                 hover:bg-[#1a1a1a]">
           <div className="flex justify-center mb-6">
